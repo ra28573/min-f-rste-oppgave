@@ -26,4 +26,8 @@ public class TicketV2 {
 
     public String getDestiantion(){
         return.this.destination;
+
+
+
+        public static void
 }
